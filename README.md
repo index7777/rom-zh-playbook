@@ -33,4 +33,5 @@
 本手冊不含任何 ROM、遊戲文字、字型或截圖。只對你自己合法擁有的遊戲操作；發佈補丁時只發佈補丁檔，不發佈 ROM。
 
 ## 授權
-（待定，見 `LICENSE-NOTE.md`）
+- 文件（README、`docs/`、`skills/`、`acceptance/README.md`）：CC BY 4.0，見 `LICENSE-docs.md`。轉用請標示出處。
+- 程式（`tools/`、`acceptance/*.py`）：MIT，見 `LICENSE`。
